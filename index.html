@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Quiz System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+        <h1>Online Quiz System</h1>
+        <p>Select a category to start:</p>
+        <button onclick="startQuiz('Science')">Science</button>
+        <button onclick="startQuiz('Math')">Math</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen hidden">
+        <div class="quiz-header">
+            <h2 id="category-title"></h2>
+            <div class="timer">Time Left: <span id="timer">300</span>s</div>
+        </div>
+        <div id="question-container">
+            <p id="question-text"></p>
+            <div id="options"></div>
+        </div>
+        <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen hidden">
+        <h2>Quiz Completed!</h2>
+        <p id="score-text"></p>
+        <p id="grade-text"></p>
+        <button onclick="restartQuiz()">Restart Quiz</button>
+        <h3>High Scores</h3>
+        <ul id="high-scores"></ul>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

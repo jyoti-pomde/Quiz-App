@@ -1,0 +1,96 @@
+Science|What is the basic unit of life?|Cell|Atom|Organ|Molecule|Cell
+Science|The Earth revolves around the ___?|Sun|Moon|Mars|Venus|Sun
+Science|H2O is the chemical formula for?|Water|Oxygen|Hydrogen|Carbon|Water
+Science|Which planet is known as the Red Planet?|Mars|Venus|Earth|Jupiter|Mars
+Science|Sound travels fastest in?|Air|Water|Steel|Vacuum|Steel
+Science|Which gas do plants release?|Oxygen|CO2|Nitrogen|Hydrogen|Oxygen
+Science|Boiling point of water at sea level is?|100°C|90°C|120°C|80°C|100°C
+Science|Light year measures?|Distance|Time|Speed|Mass|Distance
+Science|What organ purifies blood?|Kidney|Liver|Heart|Lungs|Kidney
+Science|Atomic number of Hydrogen is?|1|2|3|4|1
+Science|What does DNA stand for?|Deoxyribonucleic Acid|Ribonucleic Acid|Nucleic Acid|None|Deoxyribonucleic Acid
+Science|The human brain is part of which system?|Nervous|Digestive|Respiratory|Circulatory|Nervous
+Science|Which vitamin is produced by the skin?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12|Vitamin D
+Science|Which planet has rings?|Saturn|Earth|Mars|Venus|Saturn
+Science|What is the chemical symbol for Sodium?|Na|S|NaCl|N|Na
+Science|Air is mainly composed of?|Nitrogen|Oxygen|Carbon Dioxide|Hydrogen|Nitrogen
+Science|The process of water cycle involves?|Evaporation|Condensation|Precipitation|All of these|All of these
+Science|What is the speed of light?|3×10^8 m/s|1×10^8 m/s|3×10^6 m/s|1×10^6 m/s|3×10^8 m/s
+Science|The center of an atom is called?|Nucleus|Electron|Proton|Neutron|Nucleus
+Science|Which force keeps us on the ground?|Gravity|Magnetism|Friction|Electricity|Gravity
+Science|Which organ pumps blood?|Heart|Liver|Kidney|Lungs|Heart
+Science|What do bees produce?|Honey|Milk|Wax|Sugar|Honey
+Science|Plants make food by?|Photosynthesis|Respiration|Digestion|Transpiration|Photosynthesis
+Science|Which gas do humans breathe?|Oxygen|Nitrogen|CO2|Helium|Oxygen
+Science|What part of the cell contains genetic material?|Nucleus|Cytoplasm|Membrane|Ribosome|Nucleus
+Science|Which element has atomic number 8?|Oxygen|Gold|Helium|Iron|Oxygen
+Science|Human heart has how many chambers?|4|2|3|5|4
+Science|Which planet is closest to the Sun?|Mercury|Venus|Earth|Mars|Mercury
+Science|Which system pumps blood to the body?|Circulatory|Digestive|Nervous|Respiratory|Circulatory
+Science|The human skeleton has how many bones?|206|205|200|210|206
+Science|What is the SI unit of force?|Newton|Joule|Pascal|Watt|Newton
+Science|Water boils at what temperature?|100°C|90°C|110°C|120°C|100°C
+Science|Plants need sunlight for?|Photosynthesis|Growth|Color|Shape|Photosynthesis
+Science|Which gas causes greenhouses effect?|CO2|O2|N2|H2|CO2
+Science|A complete circuit has?|Source and load|Source only|Load only|None|Source and load
+Science|What is reflex action?|Automatic|Voluntary|Learned|Delayed|Automatic
+Science|Which is a fossil fuel?|Coal|Water|Air|Sand|Coal
+Science|Salt is made of?|Sodium and Chlorine|Carbon and Oxygen|Hydrogen and Oxygen|Nitrogen and Oxygen|Sodium and Chlorine
+Science|Sound needs what to travel?|Medium|Vacuum|Nothing|Space|Medium
+Science|Which planet is biggest?|Jupiter|Earth|Mars|Venus|Jupiter
+Science|Body’s first line of defense?|Skin|Blood|Heart|Lungs|Skin
+Science|The largest organ is?|Skin|Heart|Liver|Brain|Skin
+Science|Moon reflects?|Sun’s light|Earth’s light|Mars light|No light|Sun’s light
+Science|We see objects because of?|Reflection|Refraction|Absorption|Scattering|Reflection
+Science|Lightning is?|Electricity|Fire|Water|Air|Electricity
+Science|What is erosion?|Wearing away|Growing bigger|Water increase|Soil formation|Wearing away
+Science|Which organ stores bile?|Gallbladder|Heart|Lung|Kidney|Gallbladder
+Science|Blood carries?|Oxygen|Water|Food|Waste|Oxygen
+Science|What is a habitat?|Place where organism lives|Food|Water|Air|Place where organism lives
+Science|Which vitamin is in citrus?|Vitamin C|Vitamin D|Vitamin E|Vitamin K|Vitamin C
+Science|What is freezing point of water?|0°C|100°C|50°C|10°C|0°C
+Science|Which part holds plants upright?|Stem|Leaf|Root|Flower|Stem
+Science|Fish breathe by?|Gills|Lungs|Fins|Skin|Gills
+Science|Earth’s core is mostly?|Iron|Gold|Copper|Silver|Iron
+Science|A lustrous metal is?|Gold|Plastic|Wood|Rubber|Gold
+Science|Which sense organ detects smell?|Nose|Eye|Ear|Tongue|Nose
+Science|Which animals lay eggs?|Birds|Dogs|Cats|Cows|Birds
+Science|The wettest planet is?|Earth|Mars|Venus|Mercury|Earth
+Science|Which gas do plants use?|CO2|Oxygen|Nitrogen|Helium|CO2
+Science|What provides energy for Earth system?|Sun|Moon|Stars|Mars|Sun
+Science|What element is needed for combustion?|Oxygen|Nitrogen|Hydrogen|Carbon|Oxygen
+Math|5 + 7 = ?|12|10|14|15|12
+Math|Square root of 81?|9|8|7|6|9
+Math|10 * 10 = ?|100|90|110|120|100
+Math|50 / 5 = ?|10|5|15|8|10
+Math|2^3 = ?|8|6|4|10|8
+Math|7 + 6 - 4 = ?|9|10|11|8|9
+Math|What is 15% of 200?|30|25|35|40|30
+Math|Sum of angles in triangle?|180°|90°|360°|270°|180°
+Math|0.25 as fraction?|1/4|1/2|1/3|1/5|1/4
+Math|Pi approx value?|3.14|2.14|3.41|3.41|3.14
+Math|Find x if 2x = 10|5|10|8|6|5
+Math|What is 45 + 55?|100|90|110|95|100
+Math|What is 9*9?|81|72|91|99|81
+Math|What is 100 - 37?|63|67|73|53|63
+Math|What is 8*7?|56|48|64|52|56
+Math|What is 14+6?|20|18|22|24|20
+Math|Area of square of side 5?|25|20|30|35|25
+Math|10% of 50?|5|10|8|4|5
+Math|LCM of 4 and 6?|12|24|18|8|12
+Math|HCF of 12 and 18?|6|3|2|9|6
+Math|Next in series: 2,4,6,8,?|10|12|9|14|10
+Math|What is 7*8?|56|49|64|72|56
+Math|What is 11+11?|22|20|24|28|22
+Math|10 squared?|100|90|110|120|100
+Math|15 - 8 = ?|7|6|5|8|7
+Math|Half of 80?|40|30|20|50|40
+Math|What is 7+13?|20|19|18|17|20
+Math|What is 5*12?|60|50|70|40|60
+Math|What is 8*8?|64|56|72|48|64
+Math|What is 3*7?|21|24|28|18|21
+Math|The perimeter of rectangle 5x4?|18|20|22|24|18
+Math|What is 2+2?|4|3|5|6|4
+Math|What is 18/3?|6|5|7|8|6
+Math|What is 27/9?|3|1|2|6|3
+Math|Square of 12?|144|142|148|152|144
