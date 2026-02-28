@@ -5,7 +5,7 @@
     font-family: 'Arial', sans-serif;
 }
 body {
-    background: #f0f2f5;
+    background: linear-gradient(-45deg, #ff6ec4,#7873f5,#4facfe,#43e97b);
     display: flex;
     justify-content: center;
     align-items: center;

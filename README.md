@@ -3,7 +3,7 @@
 
 A professional web-based Quiz Game built using HTML, CSS, and JavaScript.
 The game loads questions dynamically from a question bank and displays 10 random questions each time, ensuring a unique experience for every attempt.
-
+g
 
 🚀 Features
 
